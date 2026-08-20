@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "975831555814",
+    "project_id": "control-ambulancia",
+    "storage_bucket": "control-ambulancia.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:975831555814:android:b00a091322ce122837e527",
+        "android_client_info": {
+          "package_name": "com.example.ems911"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD58C5ISIKUPCif9PEIBFkIXsi9JOM99AA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
