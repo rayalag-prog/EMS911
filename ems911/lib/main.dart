@@ -30,8 +30,8 @@ class EMS911App extends StatelessWidget {
       routes: {
         '/login': (context) => const LoginScreen(),
         '/admin': (context) => const AdminDashboard(),
-        '/lider': (context) => const LiderDashboard(),
         '/paramedico': (context) => const ParamedicoDashboard(),
+        '/lider': (context) => const LiderDashboard(),
       },
     );
   }

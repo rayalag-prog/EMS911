@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'paramedico/checklist_screen.dart';
+import 'paramedico/mi_horario.dart';
 
 class ParamedicoDashboard extends StatelessWidget {
   const ParamedicoDashboard({super.key});
@@ -101,6 +102,21 @@ class ParamedicoDashboard extends StatelessWidget {
                       ScaffoldMessenger.of(context).showSnackBar(
                         const SnackBar(
                           content: Text('Módulo de protocolos en construcción'),
+                        ),
+                      );
+                    },
+                  ),
+                  _buildActionCard(
+                    context,
+                    icon: Icons.calendar_month,
+                    label: 'Mi Horario',
+                    subtitle: 'Ver turnos mensuales',
+                    color: const Color(0xFF003366),
+                    onTap: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => const MiHorario(),
                         ),
                       );
                     },
